@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "authorization": {
+    "remove_description": "Describe only the authorized occluders.",
+    "protected_description": "Describe subject, support/contact zones, and untouched regions.",
+    "generative_edit_authorized": false
+  },
+  "paths": {
+    "original": "input/original.png",
+    "target_mask": "masks/target.png",
+    "protect_mask": "masks/protect.png",
+    "support_mask": "masks/support.png",
+    "donor_mask": "masks/donor.png",
+    "risk_mask": "masks/risk.png"
+  },
+  "route": "exact-donor-copy",
+  "route_notes": "Use authorized-generative only with explicit authorization and a provenance JSON containing requested_model, effective_model, and request_id fields.",
+  "qa_thresholds": {
+    "max_changed_outside_commit": 0,
+    "max_protect_changed": 0,
+    "max_source_reuse_fraction": 0.25,
+    "source_jump_step": 8.0,
+    "max_source_jump_fraction": 0.25,
+    "max_boundary_gradient_ratio": 2.0
+  },
+  "visual_review_status": "pending",
+  "notes": "Calibrate quantitative thresholds for the image. Defaults are not universal perceptual guarantees."
+}

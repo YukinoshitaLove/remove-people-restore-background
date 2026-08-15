@@ -1,0 +1,33 @@
+name: validate
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install runtime dependencies
+        run: python -m pip install -r plugins/remove-people-restore-background/skills/remove-people-restore-background/scripts/requirements.txt
+      - name: Create synthetic fixtures
+        run: python tests/make_synthetic_fixtures.py --output build-fixtures
+      - name: Run script suite
+        run: >-
+          python tests/run_skill_tests.py
+          --python "$(command -v python)"
+          --skill plugins/remove-people-restore-background/skills/remove-people-restore-background
+          --fixtures build-fixtures
+          --output build-results
+      - name: Parse manifests
+        run: |
+          python -m json.tool plugins/remove-people-restore-background/.codex-plugin/plugin.json >/dev/null
+          python -m json.tool .agents/plugins/marketplace.json >/dev/null

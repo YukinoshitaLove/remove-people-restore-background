@@ -1,0 +1,20 @@
+{
+  "name": "remove-people-restoration",
+  "interface": {
+    "displayName": "Remove People Restoration"
+  },
+  "plugins": [
+    {
+      "name": "remove-people-restore-background",
+      "source": {
+        "source": "local",
+        "path": "./plugins/remove-people-restore-background"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

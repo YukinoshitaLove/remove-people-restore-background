@@ -1,0 +1,27 @@
+{
+  "name": "remove-people-restore-background",
+  "version": "0.1.2",
+  "description": "Conservative people removal and plausible background reconstruction with auditable masks, pixel locks, provenance, and QA.",
+  "author": {
+    "name": "Community Contributors"
+  },
+  "license": "Apache-2.0",
+  "keywords": [
+    "image-editing",
+    "photo-restoration",
+    "background-reconstruction",
+    "quality-assurance"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Remove People Restore Background",
+    "shortDescription": "Remove people and audit reconstructed backgrounds.",
+    "longDescription": "A conservative workflow for authorized people removal, plausible hidden-background reconstruction, exact pixel-lock verification, donor source-map auditing, provenance recording, and explicit visual review.",
+    "developerName": "Community Contributors",
+    "category": "Productivity",
+    "capabilities": [
+      "Write"
+    ],
+    "defaultPrompt": "Use $remove-people-restore-background to remove the authorized non-subject people, preserve protected pixels, reconstruct only a plausible background, and produce the required QA evidence."
+  }
+}

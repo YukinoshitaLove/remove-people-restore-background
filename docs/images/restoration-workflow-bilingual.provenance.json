@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "asset": "docs/images/restoration-workflow-bilingual.png",
+  "sha256": "ad060b6fe080d4d2460243efc71da16e0962e49f46cd3030bc22aad59a2e43f2",
+  "dimensions": {
+    "width": 1536,
+    "height": 1024
+  },
+  "format": "PNG",
+  "requested_model": "gpt-image-2",
+  "generation_path": "OpenAI built-in image generation tool",
+  "embedded_c2pa_claim_observed": {
+    "software_agent_name": "gpt-image",
+    "software_agent_version": "2.0",
+    "digital_source_type": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+    "claim_generator": "OpenAI Media Service API"
+  },
+  "local_c2pa_signature_validation": "NOT_RUN_NO_C2PA_VALIDATOR_INSTALLED",
+  "request_id": null,
+  "selection": "Final iteration selected after visual verification of the exact-donor and authorized-generative branches, the refusal evidence state, the hard-lock-to-QA chain, and evidence recording for every terminal outcome.",
+  "truth_boundary": "The workflow illustration uses synthetic imagery and does not contain or reconstruct a user photograph."
+}

@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+*.zip
+dist/
+.venv/
+.DS_Store
+input/
+output/
+runs/

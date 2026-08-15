@@ -1,0 +1,4 @@
+interface:
+  display_name: "Remove People, Restore Background"
+  short_description: "Remove people while protecting untouched pixels"
+  default_prompt: "Use $remove-people-restore-background to remove authorized non-subject people, reconstruct only a plausible hidden background, and produce auditable QA artifacts."
